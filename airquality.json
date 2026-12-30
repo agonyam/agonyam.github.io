@@ -1,11 +1,11 @@
 {
   "locationId": 162192,
   "locationName": "Akçakoyun",
-  "pm02": 7.0,
-  "rco2": 418,
-  "atmp": 6.3,
-  "rhum": 76,
-  "tvoc": 168.4,
-  "timestamp": "2026-12-29T18:39:06.000Z",
-  "fetchedAt": "2026-12-29T18:39:21Z"
+  "pm02": 2.0,
+  "rco2": 429,
+  "atmp": 4.3,
+  "rhum": 75,
+  "tvoc": 79.0,
+  "timestamp": "2026-12-30T00:16:38.000Z",
+  "fetchedAt": "2026-12-30T00:16:50Z"
 }
